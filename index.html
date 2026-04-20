@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="toggle">
+    <button id="modeToggle">🌙</button>
+</div>
+
+<div class="wrapper">
+    <form id="form" class="card">
+        <h2>✨ Contact Me</h2>
+
+        <div class="inputBox">
+            <input type="text" id="name" placeholder=" " required>
+            <span>Name</span>
+            <small id="nameError"></small>
+        </div>
+
+        <div class="inputBox">
+            <input type="text" id="email" placeholder=" " required>
+            <span>Email</span>
+            <small id="emailError"></small>
+        </div>
+
+        <div class="inputBox">
+            <textarea id="message" placeholder=" " required></textarea>
+            <span>Message</span>
+            <small id="messageError"></small>
+        </div>
+
+        <button type="submit">Send 🚀</button>
+        <div id="errorBox"></div>
+        <div id="successBox"></div>
+
+        <div id="loader"></div>
+        <p id="successMsg"></p>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
